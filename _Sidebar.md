@@ -1,9 +1,9 @@
 [![**EssentialsX Wiki**](https://camo.githubusercontent.com/9ad178e5cf76a372d6aaee8bbdf13485fbc1d51b/68747470733a2f2f692e696d6775722e636f6d2f435034535a70422e706e67)](https://github.com/EssentialsX/Essentials/wiki)
 
 ## Getting started
-* [Download EssentialsX](Downloading-EssentialsX)
-* [Commands](https://essinfo.xeya.me/index.php?page=commands)
-* [Permissions](https://essinfo.xeya.me/index.php?page=permissions)
+* [Download EssentialsX](https://essentialsx.net/downloads.html)
+* [Commands](https://essinfo.xeya.me/commands.html)
+* [Permissions](https://essinfo.xeya.me/permissions.html)
 
 ## Features
 * [Improvements over Essentials](Improvements)
